@@ -1,0 +1,252 @@
+[
+  {
+    "id": "T01",
+    "type": "local",
+    "question": "Which field sets security constraints such as the user and group IDs of a Pod?",
+    "relevant": [
+      "pods#pod-security"
+    ]
+  },
+  {
+    "id": "T02",
+    "type": "local",
+    "question": "What network restrictions apply to a network-isolated Pod?",
+    "relevant": [
+      "pods#network-isolated-pods"
+    ]
+  },
+  {
+    "id": "T03",
+    "type": "local",
+    "question": "What can I infer about a configured postStart hook when the container state is Running?",
+    "relevant": [
+      "pod-lifecycle#container-state-running"
+    ]
+  },
+  {
+    "id": "T04",
+    "type": "local",
+    "question": "Which probe should detect a deadlock in an already running application?",
+    "relevant": [
+      "pod-lifecycle#liveness-probe"
+    ]
+  },
+  {
+    "id": "T05",
+    "type": "local",
+    "question": "How does a failed readiness check affect traffic to a Pod?",
+    "relevant": [
+      "pod-lifecycle#readiness-probe"
+    ]
+  },
+  {
+    "id": "T06",
+    "type": "local",
+    "question": "How many instances does a Deployment create if the replicas field is omitted?",
+    "relevant": [
+      "deployment#replicas"
+    ]
+  },
+  {
+    "id": "T07",
+    "type": "local",
+    "question": "How do I undo a rollout and go back to a specific Deployment revision?",
+    "relevant": [
+      "deployment#rolling-back-to-a-previous-revision"
+    ]
+  },
+  {
+    "id": "T08",
+    "type": "local",
+    "question": "How can I detach a Pod from a ReplicaSet for debugging without deleting the Pod?",
+    "relevant": [
+      "replicaset#isolating-pods-from-a-replicaset"
+    ]
+  },
+  {
+    "id": "T09",
+    "type": "local",
+    "question": "How is the DNS hostname of a StatefulSet member formed?",
+    "relevant": [
+      "statefulset#stable-network-id"
+    ]
+  },
+  {
+    "id": "T10",
+    "type": "local",
+    "question": "What does the statefulset.kubernetes.io/pod-name label allow a Service to do?",
+    "relevant": [
+      "statefulset#pod-name-label"
+    ]
+  },
+  {
+    "id": "T11",
+    "type": "hierarchical",
+    "question": "Which changes can be made to a Pod without replacement, and how are subresources and generation involved?",
+    "relevant": [
+      "pods#pod-update-and-replacement"
+    ]
+  },
+  {
+    "id": "T12",
+    "type": "hierarchical",
+    "question": "How do containers share a network namespace, and what changes when the Pod is network isolated?",
+    "relevant": [
+      "pods#pod-networking"
+    ]
+  },
+  {
+    "id": "T13",
+    "type": "hierarchical",
+    "question": "How do Pod-wide restart choices affect application containers and sidecars in different failure scenarios?",
+    "relevant": [
+      "pod-lifecycle#pod-level-container-restart-policy"
+    ]
+  },
+  {
+    "id": "T14",
+    "type": "hierarchical",
+    "question": "How do running Pods behave when kubelet restarts and how can the restart be detected?",
+    "relevant": [
+      "pod-lifecycle#kubelet-restarts"
+    ]
+  },
+  {
+    "id": "T15",
+    "type": "hierarchical",
+    "question": "How are init containers defined and how do their lifetimes differ from those of ordinary containers and sidecars?",
+    "relevant": [
+      "init-containers#understanding-init-containers"
+    ]
+  },
+  {
+    "id": "T16",
+    "type": "hierarchical",
+    "question": "How do I create a Deployment and how does the generated template hash distinguish the resulting ReplicaSets?",
+    "relevant": [
+      "deployment#creating-a-deployment"
+    ]
+  },
+  {
+    "id": "T17",
+    "type": "hierarchical",
+    "question": "What triggers a Deployment rollout and how does it handle an in-flight update or a selector change?",
+    "relevant": [
+      "deployment#updating-a-deployment"
+    ]
+  },
+  {
+    "id": "T18",
+    "type": "hierarchical",
+    "question": "How do I scale a Deployment and how are replicas distributed during an active rollout?",
+    "relevant": [
+      "deployment#scaling-a-deployment"
+    ]
+  },
+  {
+    "id": "T19",
+    "type": "hierarchical",
+    "question": "What ordering guarantees apply when a StatefulSet grows or shrinks, and how can a management policy relax them?",
+    "relevant": [
+      "statefulset#deployment-and-scaling-guarantees"
+    ]
+  },
+  {
+    "id": "T20",
+    "type": "hierarchical",
+    "question": "How should I manage StatefulSet revision history, inspect saved revisions and perform rollbacks?",
+    "relevant": [
+      "statefulset#managing-revision-history"
+    ]
+  },
+  {
+    "id": "T21",
+    "type": "cross-reference",
+    "question": "In the introduction to Pods, which linked section explains the pattern of tightly coupled containers running together?",
+    "relevant": [
+      "pods#how-pods-manage-multiple-containers"
+    ],
+    "reference_from": "pods#what-is-a-pod"
+  },
+  {
+    "id": "T22",
+    "type": "cross-reference",
+    "question": "Which reference in the workload resources discussion explains the relationship between Pods and their controllers?",
+    "relevant": [
+      "pods#pods-and-controllers"
+    ],
+    "reference_from": "pods#workload-resources-for-managing-pods"
+  },
+  {
+    "id": "T23",
+    "type": "cross-reference",
+    "question": "Where does the discussion of Pod lifetime direct me when the scheduled node cannot start the Pod and it must be terminated?",
+    "relevant": [
+      "pod-lifecycle#pod-termination"
+    ],
+    "reference_from": "pod-lifecycle#pod-lifetime"
+  },
+  {
+    "id": "T24",
+    "type": "cross-reference",
+    "question": "Which section does the fault recovery discussion recommend for handling a failed container within the same Pod?",
+    "relevant": [
+      "pod-lifecycle#container-restarts"
+    ],
+    "reference_from": "pod-lifecycle#pod-fault-recovery"
+  },
+  {
+    "id": "T25",
+    "type": "cross-reference",
+    "question": "Where does the in-place resize guide point for the meaning of PodResizePending and PodResizeInProgress?",
+    "relevant": [
+      "pod-lifecycle#pod-conditions"
+    ],
+    "reference_from": "pod-lifecycle#pod-resize-inplace"
+  },
+  {
+    "id": "T26",
+    "type": "cross-reference",
+    "question": "Which linked section in the Deployment creation example describes the complete specification I should write?",
+    "relevant": [
+      "deployment#writing-a-deployment-spec"
+    ],
+    "reference_from": "deployment#creating-a-deployment"
+  },
+  {
+    "id": "T27",
+    "type": "cross-reference",
+    "question": "Where does the Deployment template warning send me for the rules on avoiding overlapping labels?",
+    "relevant": [
+      "deployment#selector"
+    ],
+    "reference_from": "deployment#pod-template"
+  },
+  {
+    "id": "T28",
+    "type": "cross-reference",
+    "question": "The example of proportional scaling allows two unavailable replicas. Which linked field defines that limit?",
+    "relevant": [
+      "deployment#max-unavailable"
+    ],
+    "reference_from": "deployment#proportional-scaling"
+  },
+  {
+    "id": "T29",
+    "type": "cross-reference",
+    "question": "In the StatefulSet ordinal index formula, which link explains where the number N of instances comes from?",
+    "relevant": [
+      "statefulset#replicas"
+    ],
+    "reference_from": "statefulset#ordinal-index"
+  },
+  {
+    "id": "T30",
+    "type": "cross-reference",
+    "question": "Where does the StatefulSet discussion of parallel Pod management direct me for the limit on unavailable Pods during updates?",
+    "relevant": [
+      "statefulset#maximum-unavailable-pods"
+    ],
+    "reference_from": "statefulset#parallel-pod-management"
+  }
+]

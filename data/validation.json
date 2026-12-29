@@ -1,0 +1,252 @@
+[
+  {
+    "id": "V01",
+    "type": "local",
+    "question": "Which field tells Kubernetes that a Pod requires Windows rather than Linux?",
+    "relevant": [
+      "pods#pod-os"
+    ]
+  },
+  {
+    "id": "V02",
+    "type": "local",
+    "question": "How can a kubelet run a Pod independently of the API server?",
+    "relevant": [
+      "pods#static-pods"
+    ]
+  },
+  {
+    "id": "V03",
+    "type": "local",
+    "question": "What details about exit codes and timestamps can I see after a container stops?",
+    "relevant": [
+      "pod-lifecycle#container-state-terminated"
+    ]
+  },
+  {
+    "id": "V04",
+    "type": "local",
+    "question": "How does a sidecar differ from a regular init container after startup?",
+    "relevant": [
+      "init-containers#differences-from-sidecar-containers"
+    ]
+  },
+  {
+    "id": "V05",
+    "type": "local",
+    "question": "How can I influence which Pod a ReplicaSet removes first during scale down?",
+    "relevant": [
+      "replicaset#pod-deletion-cost"
+    ]
+  },
+  {
+    "id": "V06",
+    "type": "local",
+    "question": "What happens if I change a Deployment's label selector after creation?",
+    "relevant": [
+      "deployment#label-selector-updates"
+    ]
+  },
+  {
+    "id": "V07",
+    "type": "local",
+    "question": "Which field limits how many old ReplicaSets a Deployment keeps for rollback?",
+    "relevant": [
+      "deployment#revision-history-limit"
+    ]
+  },
+  {
+    "id": "V08",
+    "type": "local",
+    "question": "How can I start numbering replicas of a StatefulSet at a value other than zero?",
+    "relevant": [
+      "statefulset#start-ordinal"
+    ]
+  },
+  {
+    "id": "V09",
+    "type": "local",
+    "question": "How can I update only StatefulSet Pods above an ordinal threshold?",
+    "relevant": [
+      "statefulset#partitions"
+    ]
+  },
+  {
+    "id": "V10",
+    "type": "local",
+    "question": "Which label allows a Service to select a StatefulSet Pod by its ordinal number?",
+    "relevant": [
+      "statefulset#pod-index-label"
+    ]
+  },
+  {
+    "id": "V11",
+    "type": "hierarchical",
+    "question": "How do direct and indirect status changes affect the observed generation of a Pod?",
+    "relevant": [
+      "pods#pod-generation"
+    ]
+  },
+  {
+    "id": "V12",
+    "type": "hierarchical",
+    "question": "How do Pod replacement and fault recovery affect the lifetime of associated objects?",
+    "relevant": [
+      "pod-lifecycle#pod-lifetime"
+    ]
+  },
+  {
+    "id": "V13",
+    "type": "hierarchical",
+    "question": "What are the two ways to resize Pods, in place or by replacing them?",
+    "relevant": [
+      "pod-lifecycle#pod-resize"
+    ]
+  },
+  {
+    "id": "V14",
+    "type": "hierarchical",
+    "question": "How are init containers used and what does a working configuration look like?",
+    "relevant": [
+      "init-containers#using-init-containers"
+    ]
+  },
+  {
+    "id": "V15",
+    "type": "hierarchical",
+    "question": "What fields define a ReplicaSet manifest, including the selector, desired count and Pod template?",
+    "relevant": [
+      "replicaset#writing-a-replicaset-manifest"
+    ]
+  },
+  {
+    "id": "V16",
+    "type": "hierarchical",
+    "question": "What alternatives to a ReplicaSet cover one-off work and a copy on every node?",
+    "relevant": [
+      "replicaset#alternatives-to-replicaset"
+    ]
+  },
+  {
+    "id": "V17",
+    "type": "hierarchical",
+    "question": "How do the surge and unavailability limits jointly govern a rolling Deployment update?",
+    "relevant": [
+      "deployment#rolling-update-deployment"
+    ]
+  },
+  {
+    "id": "V18",
+    "type": "hierarchical",
+    "question": "How does automatic PodGroup management work in a Deployment, including scheduling modes and limitations?",
+    "relevant": [
+      "deployment#automatic-podgroup-management"
+    ]
+  },
+  {
+    "id": "V19",
+    "type": "hierarchical",
+    "question": "How does a StatefulSet track past revisions and manage the retained history?",
+    "relevant": [
+      "statefulset#revision-history"
+    ]
+  },
+  {
+    "id": "V20",
+    "type": "hierarchical",
+    "question": "How do StatefulSet rolling updates handle partitions, unavailable Pods and recovery from bad changes?",
+    "relevant": [
+      "statefulset#rolling-updates"
+    ]
+  },
+  {
+    "id": "V21",
+    "type": "cross-reference",
+    "question": "Where does the comparison with regular containers send me for the rules on calculating init container resource requirements?",
+    "relevant": [
+      "init-containers#resource-sharing-within-containers"
+    ],
+    "reference_from": "init-containers#differences-from-regular-containers"
+  },
+  {
+    "id": "V22",
+    "type": "cross-reference",
+    "question": "Where does the detailed init container behavior link explain why initialization might run again?",
+    "relevant": [
+      "init-containers#pod-restart-reasons"
+    ],
+    "reference_from": "init-containers#detailed-behavior"
+  },
+  {
+    "id": "V23",
+    "type": "cross-reference",
+    "question": "Which section linked from workload resources explains how containers in one Pod share volumes?",
+    "relevant": [
+      "pods#pod-storage"
+    ],
+    "reference_from": "pods#workload-resources-for-managing-pods"
+  },
+  {
+    "id": "V24",
+    "type": "cross-reference",
+    "question": "Where does the Pod lifetime discussion link for injecting custom readiness information?",
+    "relevant": [
+      "pod-lifecycle#pod-readiness-gate"
+    ],
+    "reference_from": "pod-lifecycle#pod-lifetime"
+  },
+  {
+    "id": "V25",
+    "type": "cross-reference",
+    "question": "Which overview does the ReplicaSet selector description refer back to for how Pods are acquired?",
+    "relevant": [
+      "replicaset#how-a-replicaset-works"
+    ],
+    "reference_from": "replicaset#pod-selector"
+  },
+  {
+    "id": "V26",
+    "type": "cross-reference",
+    "question": "Where does the StatefulSet limitations warning direct me for manual repair after a broken rollout?",
+    "relevant": [
+      "statefulset#forced-rollback"
+    ],
+    "reference_from": "statefulset#limitations"
+  },
+  {
+    "id": "V27",
+    "type": "cross-reference",
+    "question": "Which linked section in the StatefulSet scaling guarantees defines how long a predecessor has to remain ready?",
+    "relevant": [
+      "statefulset#minimum-ready-seconds"
+    ],
+    "reference_from": "statefulset#deployment-and-scaling-guarantees"
+  },
+  {
+    "id": "V28",
+    "type": "cross-reference",
+    "question": "Where does the list of Deployment use cases send me to remove obsolete ReplicaSets?",
+    "relevant": [
+      "deployment#clean-up-policy"
+    ],
+    "reference_from": "deployment#use-case"
+  },
+  {
+    "id": "V29",
+    "type": "cross-reference",
+    "question": "In the proportional scaling example, where does the link explain the allowance for extra replicas above the target?",
+    "relevant": [
+      "deployment#max-surge"
+    ],
+    "reference_from": "deployment#proportional-scaling"
+  },
+  {
+    "id": "V30",
+    "type": "cross-reference",
+    "question": "Which field definition is linked from the failed Deployment discussion for setting the time limit on progress?",
+    "relevant": [
+      "deployment#progress-deadline-seconds"
+    ],
+    "reference_from": "deployment#failed-deployment"
+  }
+]
